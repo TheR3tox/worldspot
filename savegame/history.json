@@ -1,0 +1,37 @@
+# savegame / history.json
+{
+"games": [
+{
+"date": "2026-06-15",
+"mode": "ranked",
+"total_score": 18420,
+"rounds": [
+{"country": "Норвегия", "km": 120, "score": 4850}
+]
+}
+]
+}
+
+
+{
+"achievements": [
+{"id": "first_5000", "title": "Идеально!", "desc": "5000 очков в раунде"},
+{"id": "globe_trotter", "title": "Глобус", "desc": "10 разных стран"},
+{"id": "europe_master", "title": "Европа", "desc": "80% в Европе"}
+]
+}
+
+
+COLORS = {
+'bg': (26, 26, 46),
+'accent': (26, 107, 74),
+'text': (240, 240, 245),
+'muted': (160, 160, 180),
+'marker_guess': (239, 68, 68),
+'marker_truth': (34, 197, 94),
+}
+
+# Псевдокод Mapillary
+url = f'https://graph.mapillary.com/images?access_token=TOKEN'
+f'&fields=id&closeto={lon},{lat}'
+# Скачать thumb URL и кэшировать в assets/panoramas/

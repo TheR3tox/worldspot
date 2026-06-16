@@ -1,0 +1,8 @@
+# src/settings.py
+WIDTH, HEIGHT = 1280, 720
+FPS = 60
+TITLE = 'WorldSpot'
+MAX_SCORE = 5000
+MAP_RECT = (40, 400, 500, 260) # x,y,w,h
+PANORAMA_RECT = (40, 40, 800, 340)
+ROUND_TIME_RANKED = 180 # секунд

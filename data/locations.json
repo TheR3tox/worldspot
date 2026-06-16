@@ -1,0 +1,21 @@
+{
+"locations": [
+{
+"id": "oslo_01",
+"lat": 59.9139,
+"lon": 10.7522,
+"country": "Норвегия",
+"region": "Скандинавия",
+"panorama": "oslo_fjord.jpg",
+"difficulty": "medium"
+},
+{
+"id": "tokyo_01",
+"lat": 35.6762,
+"lon": 139.6503,
+"country": "Япония",
+"region": "Восточная Азия",
+"panorama": "tokyo_street.jpg"
+}
+]
+}
